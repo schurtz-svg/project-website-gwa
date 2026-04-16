@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hubungi WarungKu untuk pemesanan atau pertanyaan. Kami siap membantu Anda!">
+  <title>WarungKu - Kontak</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="about.html">Warung<span>Ku</span></a>
+    </div>
+    <div class="nav-links">
+      <a href="home.html">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html" class="active">Kontak</a>
+      <a href="team.html">Team</a>
+      <a href="cart.html" class="cart-link">🛒 Keranjang <span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="hero" style="padding:50px 20px">
+    <h1>📞 Hubungi Kami</h1>
+    <p>Ada pertanyaan atau ingin memesan? Jangan ragu untuk menghubungi kami!</p>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="section">
+    <div class="contact-container">
+
+      <!-- Info Kontak -->
+      <div class="contact-info">
+        <h2 style="font-size:24px;color:#d35400;margin-bottom:10px">Informasi Kontak</h2>
+
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h3>Alamat</h3>
+            <p>Jl. Makan Enak No. 123<br>Kota Banjarmasin, Kalimantan Selatan</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📱</div>
+          <div>
+            <h3>WhatsApp</h3>
+            <p>0812-3456-7890</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <h3>Email</h3>
+            <p>halo@warungku.com</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h3>Jam Operasional</h3>
+            <p>Senin - Sabtu: 08.00 - 21.00<br>Minggu: 10.00 - 20.00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Kontak -->
+      <form class="contact-form" id="contact-form" onsubmit="validasiForm(event)">
+        <h2 style="font-size:22px;color:#333;margin-bottom:20px">Kirim Pesan</h2>
+
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" placeholder="Masukkan nama Anda">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="contoh@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" placeholder="Tulis pesan Anda di sini..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-orange" style="width:100%">Kirim Pesan</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 WarungKu. Semua hak dilindungi.</p>
+    <div class="footer-links">
+      <a href="home.html">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html">Kontak</a>
+    </div>
+  </footer>
+
+  <!-- Notifikasi popup -->
+  <div id="notifikasi" class="notification"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

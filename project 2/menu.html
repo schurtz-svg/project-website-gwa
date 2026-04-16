@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar menu makanan dan minuman WarungKu. Pilih dan pesan favorit Anda!">
+  <title>WarungKu - Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+     <div class="logo">
+    <a href="about.html">Warung<span>Ku</span></a>
+    </div>
+    <div class="nav-links">
+      <a href="home.html">Beranda</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html">Kontak</a>
+      <a href="team.html">Team</a>
+      <a href="cart.html" class="cart-link">🛒 Keranjang <span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="hero" style="padding:50px 20px">
+    <h1>📋 Daftar Menu</h1>
+    <p>Temukan pilihan makanan dan minuman favorit Anda</p>
+  </section>
+
+  <!-- MENU MAKANAN -->
+  <section class="section" id="makanan">
+    <h2 class="section-title">🍚 Makanan</h2>
+    <p class="section-subtitle">Berbagai pilihan makanan berat dan ringan</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🍗</div>
+        <div class="card-body">
+          <h3>Ayam Geprek</h3>
+          <p>Ayam goreng crispy dengan sambal geprek pedas</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 18.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Ayam Geprek', 18000, '🍗')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🍜</div>
+        <div class="card-body">
+          <h3>Mie Ayam Spesial</h3>
+          <p>Mie ayam dengan bakso, pangsit, dan ayam cincang</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 15.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Mie Ayam Spesial', 15000, '🍜')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🍛</div>
+        <div class="card-body">
+          <h3>Nasi Gudeg</h3>
+          <p>Gudeg khas Jogja dengan areh, telur, dan ayam suwir</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 20.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Nasi Gudeg', 20000, '🍛')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🍲</div>
+        <div class="card-body">
+          <h3>Soto Ayam</h3>
+          <p>Soto kuning dengan ayam suwir, telur, dan kerupuk</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 16.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Soto Ayam', 16000, '🍲')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🥘</div>
+        <div class="card-body">
+          <h3>Rendang Sapi</h3>
+          <p>Rendang daging sapi empuk dengan bumbu rempah khas Padang</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 25.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Rendang Sapi', 25000, '🥘')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🍳</div>
+        <div class="card-body">
+          <h3>Nasi Goreng</h3>
+          <p>Nasi goreng spesial dengan telur mata sapi dan kerupuk</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 14.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Nasi Goreng', 14000, '🍳')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU MINUMAN -->
+  <section class="section" id="minuman" style="background-color:#fff">
+    <h2 class="section-title">🥤 Minuman</h2>
+    <p class="section-subtitle">Segar dan nikmat untuk menemani makanan Anda</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px;background-color:#e8f5e9">🍵</div>
+        <div class="card-body">
+          <h3>Es Teh Manis</h3>
+          <p>Teh manis segar dengan es batu</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 5.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Es Teh Manis', 5000, '🍵')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px;background-color:#e8f5e9">🥤</div>
+        <div class="card-body">
+          <h3>Jus Alpukat</h3>
+          <p>Jus alpukat creamy dengan susu cokelat</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 12.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Jus Alpukat', 12000, '🥤')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px;background-color:#e8f5e9">🥥</div>
+        <div class="card-body">
+          <h3>Es Kelapa Muda</h3>
+          <p>Kelapa muda segar langsung dari pohonnya</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 10.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Es Kelapa Muda', 10000, '🥥')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SNACK -->
+  <section class="section" id="snack">
+    <h2 class="section-title">🍿 Camilan</h2>
+    <p class="section-subtitle">Cocok untuk teman ngobrol atau nonton</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px;background-color:#fff3e0">🍡</div>
+        <div class="card-body">
+          <h3>Risoles Mayo</h3>
+          <p>Risoles isi sayur dan mayo, goreng crispy</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 5.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Risoles Mayo', 5000, '🍡')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px;background-color:#fff3e0">🧁</div>
+        <div class="card-body">
+          <h3>Pisang Goreng Keju</h3>
+          <p>Pisang goreng renyah dengan taburan keju dan susu</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 8.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Pisang Goreng Keju', 8000, '🧁')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px;background-color:#fff3e0">🥟</div>
+        <div class="card-body">
+          <h3>Dimsum Ayam</h3>
+          <p>Dimsum kukus isi ayam dan udang, 5 pcs per porsi</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 15.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Dimsum Ayam', 15000, '🥟')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 WarungKu. Semua hak dilindungi.</p>
+    <div class="footer-links">
+      <a href="home.html">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html">Kontak</a>
+    </div>
+  </footer>
+
+  <!-- Notifikasi popup -->
+  <div id="notifikasi" class="notification"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

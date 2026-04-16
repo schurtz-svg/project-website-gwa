@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Keranjang belanja WarungKu - Lihat pesanan Anda dan checkout.">
+  <title>WarungKu - Keranjang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+     <div class="logo">
+    <a href="about.html">Warung<span>Ku</span></a>
+    </div>
+    <div class="nav-links">
+      <a href="home.html">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html">Kontak</a>
+      <a href="team.html">Team</a>
+      <a href="cart.html" class="cart-link active">🛒 Keranjang <span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="hero" style="padding:50px 20px">
+    <h1>🛒 Keranjang Belanja</h1>
+    <p>Periksa pesanan Anda sebelum checkout</p>
+  </section>
+
+  <!-- DAFTAR KERANJANG -->
+  <section class="section">
+    <div class="cart-container">
+      <!-- Isi keranjang akan di-render oleh JavaScript -->
+      <div id="cart-list"></div>
+
+      <!-- Ringkasan belanja -->
+      <div id="cart-summary" class="cart-summary" style="display:none"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 WarungKu. Semua hak dilindungi.</p>
+    <div class="footer-links">
+      <a href="home.html">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html">Kontak</a>
+    </div>
+  </footer>
+
+  <!-- Notifikasi popup -->
+  <div id="notifikasi" class="notification"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

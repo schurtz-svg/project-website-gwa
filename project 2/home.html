@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WarungKu - Tempat jajanan dan makanan rumahan terbaik. Pesan online sekarang!">
+  <title>WarungKu - Beranda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+    <a href="about.html">Warung<span>Ku</span></a>
+    </div>
+    <div class="nav-links">
+      <a href="home.html" class="active">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html">Kontak</a>
+      <a href="team.html">Team</a>  
+      <a href="cart.html" class="cart-link">🛒 Keranjang <span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <h1>🍽️ Selamat Datang di WarungKu</h1>
+    <p>Nikmati berbagai pilihan makanan rumahan yang lezat, higienis, dan terjangkau. Pesan langsung dari rumah Anda!</p>
+    <a href="menu.html" class="btn">Lihat Menu Kami</a>
+  </section>
+
+  <!-- MENU FAVORIT -->
+  <section class="section" id="favorit">
+    <h2 class="section-title">⭐ Menu Favorit</h2>
+    <p class="section-subtitle">Pilihan terlaris yang disukai pelanggan kami</p>
+
+    <div class="card-grid">
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🍗</div>
+        <div class="card-body">
+          <h3>Ayam Geprek</h3>
+          <p>Ayam goreng crispy dengan sambal geprek pedas level pilihan</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 18.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Ayam Geprek', 18000, '🍗')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🍜</div>
+        <div class="card-body">
+          <h3>Mie Ayam Spesial</h3>
+          <p>Mie ayam dengan topping lengkap: bakso, pangsit, dan ayam cincang</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 15.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Mie Ayam Spesial', 15000, '🍜')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="card-img" style="display:flex;align-items:center;justify-content:center;font-size:72px">🍛</div>
+        <div class="card-body">
+          <h3>Nasi Gudeg</h3>
+          <p>Gudeg khas Jogja dengan areh, telur, dan ayam suwir</p>
+          <div class="card-actions">
+            <span class="card-price">Rp 20.000</span>
+            <button class="btn btn-orange" onclick="tambahKeKeranjang('Nasi Gudeg', 20000, '🍛')">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+    
+
+  <!-- KEUNGGULAN -->
+  <section class="section features" id="keunggulan">
+    <h2 class="section-title">Kenapa Pilih WarungKu?</h2>
+    <p class="section-subtitle">Kami memberikan yang terbaik untuk Anda</p>
+
+    <div class="feature-grid">
+      <div class="feature-item">
+        <div class="feature-icon">🏠</div>
+        <h3>Masakan Rumahan</h3>
+        <p>Dimasak dengan resep turun-temurun, seperti masakan ibu di rumah</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">✨</div>
+        <h3>Higienis & Segar</h3>
+        <p>Menggunakan bahan baku segar dan diolah dengan standar kebersihan tinggi</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🚀</div>
+        <h3>Pengiriman Cepat</h3>
+        <p>Pesanan Anda sampai dalam 30 menit atau kurang!</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">💰</div>
+        <h3>Harga Terjangkau</h3>
+        <p>Makanan enak tidak harus mahal. Harga ramah di kantong!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 WarungKu. Semua hak dilindungi.</p>
+    <div class="footer-links">
+      <a href="home.html">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html">Kontak</a>
+    </div>
+  </footer>
+
+  <!-- Notifikasi popup -->
+  <div id="notifikasi" class="notification"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

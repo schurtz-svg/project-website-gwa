@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Pangeran Antasari — Sekolah Menengah Kejuruan Unggulan</title>
+    <meta name="description" content="SMK Pangeran Antasari — Sekolah Menengah Kejuruan unggulan yang mencetak generasi kompeten, berkarakter, dan siap kerja.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav id="navbar" class="navbar">
+        <div class="container navbar__inner">
+            <!-- Logo -->
+            <a href="#" id="nav-logo" class="navbar__logo">
+                <div class="navbar__logo-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+                </div>
+                <div class="navbar__logo-text">
+                    <span class="navbar__logo-name">SMK Pangeran Antasari</span>
+                    <span class="navbar__logo-tagline">Excellence in Education</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <ul id="nav-menu" class="navbar__menu">
+                <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+                <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                <li><a href="#jurusan" class="nav-link">Jurusan</a></li>
+                <li><a href="#berita" class="nav-link">Berita</a></li>
+                <li><a href="#galeri" class="nav-link">Galeri</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+                <li><a href="#ppdb" id="nav-cta" class="nav-cta">PPDB 2026</a></li>
+            </ul>
+
+            <!-- Mobile Toggle -->
+            <button id="mobile-toggle" class="navbar__toggle" onclick="toggleMobile()" aria-label="Menu">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#beranda" class="mobile-link" onclick="toggleMobile()">Beranda</a>
+            <a href="#tentang" class="mobile-link" onclick="toggleMobile()">Tentang</a>
+            <a href="#jurusan" class="mobile-link" onclick="toggleMobile()">Jurusan</a>
+            <a href="#berita" class="mobile-link" onclick="toggleMobile()">Berita</a>
+            <a href="#galeri" class="mobile-link" onclick="toggleMobile()">Galeri</a>
+            <a href="#kontak" class="mobile-link" onclick="toggleMobile()">Kontak</a>
+            <a href="#ppdb" class="mobile-cta" onclick="toggleMobile()">PPDB 2026</a>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="beranda" class="hero">
+        <!-- Background Image -->
+        <div class="hero__bg">
+            <img src="assets/hero.png" alt="Kampus SMK Pangeran Antasari">
+            <div class="hero__bg-overlay-right"></div>
+            <div class="hero__bg-overlay-bottom"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="container hero__content">
+            <div class="hero__badge">
+                <span class="hero__badge-dot"></span>
+                <span>Pendaftaran PPDB 2026/2027 Telah Dibuka</span>
+            </div>
+
+            <h1 class="hero__title">
+                Mencetak Generasi
+                <span class="gradient-text--wide">Unggul</span>
+                &amp; Berkarakter
+            </h1>
+
+            <p class="hero__desc">
+                SMK Pangeran Antasari hadir sebagai lembaga pendidikan kejuruan yang siap membekali siswa dengan keterampilan profesional, karakter kuat, dan kesiapan menghadapi dunia kerja global.
+            </p>
+
+            <div class="hero__actions">
+                <a href="#ppdb" class="btn btn--primary">
+                    Daftar Sekarang
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                </a>
+                <a href="#tentang" class="btn btn--outline">
+                    Pelajari Lebih Lanjut
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="hero__scroll">
+            <div class="hero__scroll-track">
+                <div class="hero__scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== STATS BAR ===================== -->
+    <section id="stats-bar" class="stats">
+        <div class="container container--sm">
+            <div class="stats__grid">
+                <div class="stat-card">
+                    <span class="stat-number" data-target="1500">0</span>
+                    <span class="stat-label">Siswa Aktif</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="85">0</span>
+                    <span class="stat-label">Tenaga Pengajar</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="95">0</span>
+                    <span class="stat-label">% Lulusan Terserap</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="6">0</span>
+                    <span class="stat-label">Program Keahlian</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TENTANG ===================== -->
+    <section id="tentang" class="about">
+        <div class="container">
+            <div class="about__grid">
+                <!-- Image Side -->
+                <div class="about__image-wrap reveal-left">
+                    <div class="about__image">
+                        <img src="assets/academic.png" alt="Kegiatan belajar di SMK Pangeran Antasari">
+                        <div class="about__image-overlay"></div>
+                    </div>
+                    <!-- Floating Badge -->
+                    <div class="about__floating-badge">
+                        <strong>25+</strong>
+                        <span>Tahun<br>Pengalaman</span>
+                    </div>
+                    <!-- Decorative -->
+                    <div class="about__deco"></div>
+                </div>
+
+                <!-- Text Side -->
+                <div class="reveal-right">
+                    <span class="section-badge">Tentang Kami</span>
+                    <h2 class="about__title">
+                        Membangun Masa Depan dengan
+                        <span class="gradient-text">Pendidikan Berkualitas</span>
+                    </h2>
+                    <p class="about__desc">
+                        SMK Pangeran Antasari adalah sekolah menengah kejuruan yang berdedikasi tinggi dalam mencetak lulusan yang kompeten, berintegritas, dan berdaya saing. Dengan kurikulum berbasis industri dan fasilitas modern, kami memastikan setiap siswa siap menghadapi tantangan dunia kerja.
+                    </p>
+
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <div class="about__feature-icon about__feature-icon--green">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <div>
+                                <h4>Kurikulum Merdeka</h4>
+                                <p>Sesuai standar nasional terbaru</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon about__feature-icon--blue">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Lab Modern</h4>
+                                <p>Fasilitas praktik berstandar industri</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon about__feature-icon--purple">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Guru Berpengalaman</h4>
+                                <p>Tenaga pendidik profesional</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon about__feature-icon--amber">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Link &amp; Match</h4>
+                                <p>Kerjasama dengan 50+ industri</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="arrow-link">
+                        Selengkapnya tentang kami
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== JURUSAN ===================== -->
+    <section id="jurusan" class="jurusan">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header reveal-up">
+                <span class="section-badge">Program Keahlian</span>
+                <h2>Pilihan Jurusan <span class="gradient-text">Unggulan</span></h2>
+                <p>Setiap program keahlian dirancang khusus untuk mempersiapkan siswa menjadi profesional di bidangnya masing-masing.</p>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="jurusan__grid">
+                <!-- Card 1 -->
+                <div class="jurusan-card reveal-up">
+                    <div class="jurusan-icon jurusan-icon--blue">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3>Teknik Komputer &amp; Jaringan</h3>
+                    <p>Pelajari jaringan komputer, administrasi server, dan keamanan siber dengan peralatan terkini.</p>
+                    <div class="jurusan-tags">
+                        <span class="jurusan-tag jurusan-tag--blue">Networking</span>
+                        <span class="jurusan-tag jurusan-tag--blue">Cyber Security</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="jurusan-card reveal-up">
+                    <div class="jurusan-icon jurusan-icon--purple">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                    </div>
+                    <h3>Rekayasa Perangkat Lunak</h3>
+                    <p>Kuasai pemrograman, pengembangan aplikasi web &amp; mobile, serta database management.</p>
+                    <div class="jurusan-tags">
+                        <span class="jurusan-tag jurusan-tag--purple">Web Dev</span>
+                        <span class="jurusan-tag jurusan-tag--purple">Mobile App</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="jurusan-card reveal-up">
+                    <div class="jurusan-icon jurusan-icon--pink">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3>Multimedia &amp; DKV</h3>
+                    <p>Kembangkan kreativitas di bidang desain grafis, videografi, animasi, dan media interaktif.</p>
+                    <div class="jurusan-tags">
+                        <span class="jurusan-tag jurusan-tag--pink">Design</span>
+                        <span class="jurusan-tag jurusan-tag--pink">Videography</span>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="jurusan-card reveal-up">
+                    <div class="jurusan-icon jurusan-icon--green">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3>Akuntansi &amp; Keuangan</h3>
+                    <p>Dalami ilmu akuntansi, perpajakan, dan manajemen keuangan untuk karier di dunia bisnis.</p>
+                    <div class="jurusan-tags">
+                        <span class="jurusan-tag jurusan-tag--green">Accounting</span>
+                        <span class="jurusan-tag jurusan-tag--green">Finance</span>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="jurusan-card reveal-up">
+                    <div class="jurusan-icon jurusan-icon--orange">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                    </div>
+                    <h3>Bisnis &amp; Pemasaran</h3>
+                    <p>Pelajari strategi pemasaran digital, e-commerce, manajemen bisnis, dan kewirausahaan.</p>
+                    <div class="jurusan-tags">
+                        <span class="jurusan-tag jurusan-tag--orange">Marketing</span>
+                        <span class="jurusan-tag jurusan-tag--orange">E-Commerce</span>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="jurusan-card reveal-up">
+                    <div class="jurusan-icon jurusan-icon--cyan">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                    </div>
+                    <h3>Teknik Elektronika</h3>
+                    <p>Kuasai rangkaian elektronika, mikrokontroler, IoT, dan sistem otomasi industri terkini.</p>
+                    <div class="jurusan-tags">
+                        <span class="jurusan-tag jurusan-tag--cyan">IoT</span>
+                        <span class="jurusan-tag jurusan-tag--cyan">Robotics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section class="why">
+        <!-- Background glow -->
+        <div class="why__glow" aria-hidden="true"></div>
+
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-badge">Mengapa Kami</span>
+                <h2>Keunggulan <span class="gradient-text">SMK Pangeran Antasari</span></h2>
+                <p>Komitmen kami dalam memberikan pendidikan terbaik tercermin dari berbagai keunggulan yang kami miliki.</p>
+            </div>
+
+            <div class="why__grid">
+                <div class="why-card reveal-up">
+                    <div class="why-card__icon why-card__icon--amber">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <h3>Akreditasi A</h3>
+                    <p>Terakreditasi A oleh BAN-SM, menjamin kualitas pendidikan yang terstandar nasional.</p>
+                </div>
+
+                <div class="why-card reveal-up">
+                    <div class="why-card__icon why-card__icon--blue">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                    </div>
+                    <h3>Berstandar Internasional</h3>
+                    <p>Kurikulum dan sertifikasi berstandar internasional untuk daya saing global siswa.</p>
+                </div>
+
+                <div class="why-card reveal-up">
+                    <div class="why-card__icon why-card__icon--green">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></svg>
+                    </div>
+                    <h3>Beasiswa Prestasi</h3>
+                    <p>Program beasiswa untuk siswa berprestasi di bidang akademik maupun non-akademik.</p>
+                </div>
+
+                <div class="why-card reveal-up">
+                    <div class="why-card__icon why-card__icon--purple">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                    </div>
+                    <h3>Teaching Factory</h3>
+                    <p>Konsep pembelajaran berbasis produksi nyata sesuai kebutuhan industri terkini.</p>
+                </div>
+
+                <div class="why-card reveal-up">
+                    <div class="why-card__icon why-card__icon--rose">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                    </div>
+                    <h3>Lingkungan Kondusif</h3>
+                    <p>Suasana belajar yang nyaman, aman, dan mendukung tumbuh kembang karakter siswa.</p>
+                </div>
+
+                <div class="why-card reveal-up">
+                    <div class="why-card__icon why-card__icon--yellow">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+                    </div>
+                    <h3>Prestasi Gemilang</h3>
+                    <p>Ratusan prestasi di tingkat kabupaten, provinsi, nasional, hingga internasional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== BERITA / NEWS ===================== -->
+    <section id="berita" class="news">
+        <div class="container">
+            <div class="news__header reveal-up">
+                <div>
+                    <span class="section-badge">Berita &amp; Kegiatan</span>
+                    <h2 style="font-size:clamp(1.75rem,4vw,2.25rem);font-weight:700;">Kabar <span class="gradient-text">Terkini</span></h2>
+                </div>
+                <a href="#" class="arrow-link">
+                    Lihat Semua Berita
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                </a>
+            </div>
+
+            <div class="news__grid">
+                <!-- News 1 -->
+                <article class="news-card reveal-up">
+                    <div class="news-card__image">
+                        <img src="assets/activities.png" alt="Siswa SMK Pangeran Antasari juara lomba">
+                        <span class="news-card__badge news-card__badge--amber">Prestasi</span>
+                    </div>
+                    <div class="news-card__body">
+                        <div class="news-card__meta">
+                            <span class="news-card__meta-item">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                5 April 2026
+                            </span>
+                            <span>•</span>
+                            <span>3 min baca</span>
+                        </div>
+                        <h3 class="news-card__title">Siswa TKJ Raih Juara 1 Lomba Cyber Security Nasional</h3>
+                        <p class="news-card__excerpt">Tim Cyber Security SMK Pangeran Antasari berhasil meraih juara pertama dalam kompetisi keamanan siber tingkat nasional yang diselenggarakan di Jakarta.</p>
+                    </div>
+                </article>
+
+                <!-- News 2 -->
+                <article class="news-card reveal-up">
+                    <div class="news-card__image">
+                        <img src="assets/academic.png" alt="Kunjungan industri SMK">
+                        <span class="news-card__badge news-card__badge--blue">Kerjasama</span>
+                    </div>
+                    <div class="news-card__body">
+                        <div class="news-card__meta">
+                            <span class="news-card__meta-item">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                1 April 2026
+                            </span>
+                            <span>•</span>
+                            <span>2 min baca</span>
+                        </div>
+                        <h3 class="news-card__title">MoU dengan 10 Perusahaan IT untuk Program Magang</h3>
+                        <p class="news-card__excerpt">Penandatanganan kerjasama dengan sepuluh perusahaan teknologi besar untuk program magang dan penempatan kerja lulusan.</p>
+                    </div>
+                </article>
+
+                <!-- News 3 -->
+                <article class="news-card reveal-up">
+                    <div class="news-card__image">
+                        <img src="assets/hero.png" alt="PPDB SMK Pangeran Antasari">
+                        <span class="news-card__badge news-card__badge--green">Pengumuman</span>
+                    </div>
+                    <div class="news-card__body">
+                        <div class="news-card__meta">
+                            <span class="news-card__meta-item">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                28 Maret 2026
+                            </span>
+                            <span>•</span>
+                            <span>4 min baca</span>
+                        </div>
+                        <h3 class="news-card__title">PPDB 2026/2027 Resmi Dibuka — Daftar Sekarang!</h3>
+                        <p class="news-card__excerpt">Pendaftaran Peserta Didik Baru tahun ajaran 2026/2027 telah resmi dibuka. Segera daftarkan diri Anda dan raih masa depan cerah bersama kami.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== GALERI ===================== -->
+    <section id="galeri" class="gallery">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-badge">Galeri Foto</span>
+                <h2>Momen <span class="gradient-text">Berharga</span> Kami</h2>
+                <p>Dokumentasi kegiatan dan kehidupan sehari-hari di SMK Pangeran Antasari.</p>
+            </div>
+
+            <div class="gallery__grid">
+                <div class="gallery-item gallery-item--featured reveal-up">
+                    <img src="assets/hero.png" alt="Galeri SMK Pangeran Antasari">
+                    <div class="gallery-overlay"><span>Kampus Utama</span></div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="assets/academic.png" alt="Laboratorium Komputer">
+                    <div class="gallery-overlay"><span>Lab Komputer</span></div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="assets/activities.png" alt="Kegiatan Ekstrakurikuler">
+                    <div class="gallery-overlay"><span>Ekstrakurikuler</span></div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="assets/activities.png" alt="Upacara Bendera">
+                    <div class="gallery-overlay"><span>Upacara</span></div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="assets/academic.png" alt="Ruang Kelas">
+                    <div class="gallery-overlay"><span>Ruang Kelas</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA / PPDB ===================== -->
+    <section id="ppdb" class="cta">
+        <div class="cta__bg"></div>
+        <div class="cta__pattern"></div>
+
+        <div class="container cta__content reveal-up">
+            <span class="cta__badge">
+                <span class="cta__badge-dot"></span>
+                Pendaftaran Dibuka
+            </span>
+            <h2 class="cta__title">
+                Bergabunglah dengan<br>Keluarga Besar SMK Pangeran Antasari
+            </h2>
+            <p class="cta__desc">
+                Raih masa depanmu bersama kami. Daftarkan diri sekarang untuk tahun ajaran 2026/2027 dan jadilah bagian dari generasi yang siap bersaing di era global.
+            </p>
+            <div class="cta__actions">
+                <a href="#" class="btn btn--white">Daftar Online Sekarang</a>
+                <a href="#" class="btn btn--ghost">Unduh Brosur</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== KONTAK ===================== -->
+    <section id="kontak" class="contact">
+        <div class="container">
+            <div class="contact__grid">
+                <!-- Info -->
+                <div class="reveal-left">
+                    <span class="section-badge">Hubungi Kami</span>
+                    <h2 class="contact__title">Ada Pertanyaan? <span class="gradient-text">Hubungi Kami</span></h2>
+                    <p class="contact__desc">Kami siap membantu menjawab pertanyaan Anda tentang pendaftaran, program keahlian, atau informasi lainnya.</p>
+
+                    <div class="contact__info-list">
+                        <div class="contact__info-item">
+                            <div class="contact__info-icon contact__info-icon--amber">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Alamat</h4>
+                                <p>Jl. Pangeran Antasari No. 123<br>Kota Banjarmasin, Kalimantan Selatan 70123</p>
+                            </div>
+                        </div>
+                        <div class="contact__info-item">
+                            <div class="contact__info-icon contact__info-icon--green">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Telepon</h4>
+                                <p>(0511) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact__info-item">
+                            <div class="contact__info-icon contact__info-icon--blue">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@smkpangeranantasari.sch.id</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="reveal-right">
+                    <form id="contact-form" class="contact-form">
+                        <div class="contact-form__fields">
+                            <div>
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" id="name" placeholder="Masukkan nama lengkap">
+                            </div>
+                            <div>
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="contoh@email.com">
+                            </div>
+                            <div>
+                                <label for="subject">Subjek</label>
+                                <select id="subject">
+                                    <option value="">Pilih subjek</option>
+                                    <option value="ppdb">Informasi PPDB</option>
+                                    <option value="jurusan">Informasi Jurusan</option>
+                                    <option value="beasiswa">Informasi Beasiswa</option>
+                                    <option value="lainnya">Lainnya</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message">Pesan</label>
+                                <textarea id="message" rows="4" placeholder="Tulis pesan Anda di sini..."></textarea>
+                            </div>
+                            <button type="submit" class="contact-form__submit">Kirim Pesan</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Brand -->
+                <div>
+                    <div class="footer__brand">
+                        <div class="footer__brand-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+                        </div>
+                        <span class="footer__brand-name">SMK Pangeran Antasari</span>
+                    </div>
+                    <p class="footer__brand-desc">Mencetak generasi unggul, berkarakter, dan siap bersaing di era industri 4.0.</p>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="footer__social" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="#" class="footer__social" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="#" class="footer__social" aria-label="TikTok">
+                            <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="footer__heading">Tautan Cepat</h4>
+                    <ul class="footer__links">
+                        <li><a href="#beranda" class="footer__link">Beranda</a></li>
+                        <li><a href="#tentang" class="footer__link">Tentang Kami</a></li>
+                        <li><a href="#jurusan" class="footer__link">Program Keahlian</a></li>
+                        <li><a href="#berita" class="footer__link">Berita &amp; Kegiatan</a></li>
+                        <li><a href="#ppdb" class="footer__link">PPDB Online</a></li>
+                    </ul>
+                </div>
+
+                <!-- Jurusan Links -->
+                <div>
+                    <h4 class="footer__heading">Program Keahlian</h4>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">Teknik Komputer &amp; Jaringan</a></li>
+                        <li><a href="#" class="footer__link">Rekayasa Perangkat Lunak</a></li>
+                        <li><a href="#" class="footer__link">Multimedia &amp; DKV</a></li>
+                        <li><a href="#" class="footer__link">Akuntansi &amp; Keuangan</a></li>
+                        <li><a href="#" class="footer__link">Bisnis &amp; Pemasaran</a></li>
+                    </ul>
+                </div>
+
+                <!-- Jam Operasional -->
+                <div>
+                    <h4 class="footer__heading">Jam Operasional</h4>
+                    <div class="footer__schedule">
+                        <div class="footer__schedule-item">
+                            <span class="footer__schedule-day">Senin — Jumat</span>
+                            <span class="footer__schedule-time">07:00 — 16:00</span>
+                        </div>
+                        <div class="footer__schedule-item">
+                            <span class="footer__schedule-day">Sabtu</span>
+                            <span class="footer__schedule-time">07:00 — 12:00</span>
+                        </div>
+                        <div class="footer__schedule-item">
+                            <span class="footer__schedule-day">Minggu</span>
+                            <span class="footer__schedule-time footer__schedule-time--closed">Tutup</span>
+                        </div>
+                    </div>
+                    <div class="footer__hotline">
+                        <p>📞 Hotline PPDB</p>
+                        <p>0812-3456-7890</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider & Copyright -->
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 SMK Pangeran Antasari. Hak cipta dilindungi.</p>
+                <div class="footer__legal">
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat &amp; Ketentuan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== BACK TO TOP ===================== -->
+    <button id="back-to-top" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Kembali ke atas">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+    </button>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script>
+        // ---- Mobile Menu Toggle ----
+        function toggleMobile() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('open');
+        }
+
+        // ---- Navbar Scroll Effect ----
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+                backToTop.classList.add('visible');
+            } else {
+                navbar.classList.remove('scrolled');
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        // ---- Counter Animation ----
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 2000;
+                const startTime = performance.now();
+
+                function updateCounter(currentTime) {
+                    const elapsed = currentTime - startTime;
+                    const progress = Math.min(elapsed / duration, 1);
+                    // Ease-out cubic
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    counter.textContent = Math.round(target * eased);
+
+                    if (progress < 1) {
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target;
+                    }
+                }
+
+                requestAnimationFrame(updateCounter);
+            });
+        }
+
+        // ---- Intersection Observer for Reveal Animations ----
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+
+                    // Trigger counter animation when stats section is visible
+                    if (entry.target.closest('#stats-bar')) {
+                        animateCounters();
+                    }
+
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all reveal elements
+        document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .stat-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // ---- Smooth Scroll for nav links ----
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ---- Active nav link on scroll ----
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const top = section.offsetTop - 120;
+                if (scrollY >= top) current = section.getAttribute('id');
+            });
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
