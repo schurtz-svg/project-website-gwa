@@ -197,4 +197,111 @@ function validasiForm(event) {
 window.onload = function () {
   updateBadge();
   tampilkanKeranjang();
+  initSlideshow();
 };
+
+// ---- SLIDESHOW CAROUSEL ----
+// Slide otomatis untuk Menu Favorit di halaman home
+function initSlideshow() {
+  var track = document.getElementById('slideshow-track');
+  var dotsContainer = document.getElementById('slide-dots');
+  var prevBtn = document.getElementById('slide-prev');
+  var nextBtn = document.getElementById('slide-next');
+  var slideshow = document.getElementById('slideshow');
+
+  // Jika elemen tidak ditemukan (bukan di halaman home), berhenti
+  if (!track || !dotsContainer) return;
+
+  var slides = track.querySelectorAll('.slideshow-slide');
+  var totalSlides = slides.length;
+  var currentSlide = 0;
+  var autoPlayInterval = null;
+  var autoPlayDelay = 3000; // 3 detik per slide (agar setiap menu sempat terlihat)
+
+  // Buat pagination dots
+  for (var i = 0; i < totalSlides; i++) {
+    var dot = document.createElement('button');
+    dot.className = 'slide-dot';
+    dot.setAttribute('aria-label', 'Slide ' + (i + 1));
+    dot.setAttribute('data-index', i);
+    dot.addEventListener('click', function () {
+      goToSlide(parseInt(this.getAttribute('data-index')));
+      resetAutoPlay();
+    });
+    dotsContainer.appendChild(dot);
+  }
+
+  // Fungsi pindah ke slide tertentu
+  function goToSlide(index) {
+    if (index < 0) {
+      currentSlide = totalSlides - 1;
+    } else if (index >= totalSlides) {
+      currentSlide = 0;
+    } else {
+      currentSlide = index;
+    }
+    track.style.transform = 'translateX(-' + (currentSlide * 100) + '%)';
+    updateDots();
+  }
+
+  // Update dots aktif
+  function updateDots() {
+    var dots = dotsContainer.querySelectorAll('.slide-dot');
+    for (var j = 0; j < dots.length; j++) {
+      if (j === currentSlide) {
+        dots[j].classList.add('active');
+      } else {
+        dots[j].classList.remove('active');
+      }
+    }
+  }
+
+  // Slide berikutnya
+  function nextSlide() {
+    goToSlide(currentSlide + 1);
+  }
+
+  // Slide sebelumnya
+  function prevSlide() {
+    goToSlide(currentSlide - 1);
+  }
+
+  // Auto play
+  function startAutoPlay() {
+    autoPlayInterval = setInterval(nextSlide, autoPlayDelay);
+  }
+
+  function stopAutoPlay() {
+    clearInterval(autoPlayInterval);
+  }
+
+  function resetAutoPlay() {
+    stopAutoPlay();
+    startAutoPlay();
+  }
+
+  // Event listener untuk tombol panah
+  if (prevBtn) {
+    prevBtn.addEventListener('click', function () {
+      prevSlide();
+      resetAutoPlay();
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', function () {
+      nextSlide();
+      resetAutoPlay();
+    });
+  }
+
+  // Pause auto-play saat hover
+  if (slideshow) {
+    slideshow.addEventListener('mouseenter', stopAutoPlay);
+    slideshow.addEventListener('mouseleave', startAutoPlay);
+  }
+
+  // Inisialisasi
+  goToSlide(0);
+  startAutoPlay();
+}
